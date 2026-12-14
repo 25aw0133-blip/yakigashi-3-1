@@ -1,0 +1,2389 @@
+/* 焼き菓子3&1 — smartphone top page (home body rebuilt 2026-12-08 from Poe's HTML, 393 x 4956 after the 2026-12-08 serif restyle from Poe's screenshots; hero kept from Figma node 292:576) */
+
+.sp-root {
+  background: #f5e9d3;
+  min-height: 100vh;
+}
+
+.sp-viewport {
+  position: relative;
+  margin: 0 auto;
+  overflow: hidden;
+  background: #f5e9d3;
+}
+
+.sp-canvas {
+  position: relative;
+  width: 393px;
+  height: 4956px;
+  transform-origin: top left;
+  background: #f5e9d3;
+  color: #000;
+  font-family: 'Inter', sans-serif;
+}
+
+.abs {
+  position: absolute;
+}
+
+.fit-cover {
+  object-fit: cover;
+}
+
+.fit-contain {
+  object-fit: contain;
+  width: 100%;
+  height: 100%;
+}
+
+/* ---------- Header ---------- */
+.sp-header {
+  position: fixed;
+  top: 0;
+  z-index: 40;
+  width: 393px;
+  height: 60px;
+  transform-origin: top left;
+  background: #f5e9d3;
+}
+
+/* (The .sp-header-white variant was removed 2026-12-09: the header is cream
+   on every page now, including the two white pages #/review and
+   #/order-complete, whose canvases stay white.) */
+
+.logo-btn {
+  display: block;
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+}
+
+.logo-btn img {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.header-btn {
+  display: block;
+}
+
+.header-btn img {
+  width: 100%;
+  height: 100%;
+}
+
+/* Cart count badge (2026-12-09): small brown circle with a white number,
+   top-right of the 33×30 header cart icon. Shown only when the count is > 0
+   (rendered conditionally in SiteHeader). min-width + side padding let it
+   grow for 2-digit counts; it sits inside the scaled header, so it scales
+   with the header at every viewport width. */
+.header-cart-badge {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  min-width: 16px;
+  height: 16px;
+  padding: 0 3px;
+  box-sizing: border-box;
+  border-radius: 8px;
+  background: #846041;
+  color: #fff;
+  font-family: 'Noto Serif JP', serif;
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 16px;
+  text-align: center;
+  pointer-events: none;
+}
+
+/* ---------- Hero ---------- */
+.hero-orange {
+  background: orange;
+}
+
+.hero-photo {
+  overflow: hidden;
+}
+
+.hero-photo img {
+  position: absolute;
+  left: -74.64%;
+  top: -53%;
+  width: 176.16%;
+  height: 180.5%;
+  max-width: none;
+}
+
+.tagline {
+  transform: translateX(-50%);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 20px;
+  text-align: center;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.hero-title {
+  transform: translateX(-50%);
+  font-family: 'Alice', serif;
+  font-size: 24px;
+  line-height: 20px;
+  text-align: center;
+  white-space: nowrap;
+}
+
+/* ---------- Sections ---------- */
+.section-title {
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 25px;
+  white-space: nowrap;
+}
+
+.centered-x {
+  transform: translateX(-50%);
+  text-align: center;
+}
+
+.photo-rounded {
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+.about-body {
+  font-size: 10px;
+  line-height: 20px;
+}
+
+.about-body p {
+  margin-bottom: 0;
+}
+
+.about-heading {
+  font-weight: 500;
+}
+
+.brown-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 219px;
+  height: 38px;
+  border-radius: 10px;
+  background: #8b5e3c;
+  color: #fff;
+  font-size: 12px;
+  line-height: normal;
+}
+
+.divider {
+  height: 1px;
+}
+
+.item-title {
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 30px;
+  white-space: nowrap;
+}
+
+.item-text {
+  font-size: 10px;
+  line-height: 15px;
+  white-space: pre-wrap;
+}
+
+/* ---------- Home ingredients row (Poe's HTML spec, 2026-12-08) ---------- */
+.ing-logo {
+  display: block;
+  object-fit: contain;
+}
+
+.ing-row {
+  display: flex;
+  justify-content: space-between;
+}
+
+.ing-col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 72px;
+}
+
+.ing-ico {
+  height: 46px;
+  max-width: 64px;
+  object-fit: contain;
+}
+
+.ing-label {
+  margin-top: 6px;
+  font-size: 9px;
+  line-height: 14px;
+  text-align: center;
+  white-space: pre-wrap;
+}
+
+/* ---------- Access ---------- */
+.access-info {
+  font-size: 9px;
+  font-weight: 500;
+  line-height: 20px;
+  white-space: pre-wrap;
+}
+
+.access-info p {
+  display: flex;
+}
+
+.access-info .info-label {
+  flex: 0 0 108px;
+}
+
+.access-info a {
+  color: #000;
+  word-break: break-all;
+}
+
+/* ---------- Back to top ---------- */
+.to-top {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: #f5e9d3;
+}
+
+.to-top img {
+  width: 28px;
+  height: 19px;
+  object-fit: contain;
+}
+
+.to-top span {
+  margin-top: 13px;
+  font-family: 'Noto Serif JP', serif;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: normal;
+  color: #000;
+  white-space: nowrap;
+}
+
+/* ---------- Footer (Poe's photo spec, 2026-12-08) ----------
+   Serif site-wide (Noto Serif JP, links 15px / copyright ~8px) to match
+   Poe's footer photo image-6b045486.png — the photo's text is serif.
+   The home page already had the serif links (via .home-serif); 2026-12-08
+   Poe repeated the request because the other pages' footers were Inter
+   16px/7px. Copyright is ~8px per Poe's 23:37 JST correction
+   (「Copyright の文字が小さい…font size 8pxぐらいです」) — the 12px
+   from the first serif pass was too large. The .home-serif footer
+   overrides that used to live below are now redundant (same values)
+   and were removed.
+   Letter-spacing 0.5px (2026-12-08, Poe: 「この写真と同じ font space」):
+   measured from the photo (754x854) vs the render (393x305). Horizontal
+   scale 1.91x (brown wave spans 750px in the photo vs 393px render;
+   Instagram gradient 45px vs 23px). Photo ink widths ÷ 1.91 vs the
+   browser-measured element widths: オンラインショップ 138.7 vs 132.4,
+   一覧商品 61.8 vs 59.4, アクセス 58.6 vs 58.9, 買い物ガイド 91.1 vs
+   88.6, ギフトセット 89.0 vs 88.6 — the photo's links are consistently
+   roomier; least-squares fit gives letter-spacing ≈ +0.5px (the old
+   -0.16px came from Figma's old-footer tracking). The copyright needs
+   no change: the photo's copyright is the old 12px home size, and
+   normalised to 8px its width matches the render at letter-spacing
+   normal, so .copyright keeps letter-spacing normal. */
+.footer-link {
+  font-family: 'Noto Serif JP', 'Hiragino Mincho ProN', serif;
+  font-size: 15px;
+  line-height: 1.4;
+  letter-spacing: 0.5px;
+  color: #fff;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.footer-insta {
+  line-height: 0;
+  cursor: pointer;
+}
+
+.copyright {
+  font-family: 'Noto Serif JP', 'Hiragino Mincho ProN', serif;
+  font-size: 8px;
+  line-height: normal;
+  color: #fff;
+  white-space: nowrap;
+}
+
+/* ---------- Home page — serif restyle from Poe's HTML screenshots (2026-12-08) ----------
+   The whole home page is Noto Serif JP (600 body / 700 headings). Sizes measured
+   from Poe's 7 screenshots of the rendered HTML (750px wide, x0.524 to design px):
+   section titles 21px, online-shop title 24px, item headings 20px, access headings
+   16px, body 13.5px/22px (online-shop 13.5px/28px), paragraph gap 12px (gift text
+   7px), buttons 207x44/15px, photo radius 8px, stamp 90px left-aligned, icons
+   36px tall, labels 9px, footer links 15px / copyright ~8px (serif,
+   site-wide since 2026-12-08 per Poe's footer photo — the footer rules
+   are no longer home-only). Body
+   text is justified in こだわり (as in the screenshots), centred in ギフトセット,
+   left-aligned in オンラインショップ. The こだわり photos sit BELOW their text
+   (HTML order: heading, body, photo) — the previous build had photo first.
+   The HTML's <br class="line_break"> breaks are NOT rendered in the screenshots
+   (the text wraps naturally), so the こだわり body texts flow without <br/>s;
+   the gift text keeps its 3-paragraph structure. All rules are scoped under .home-serif so the other 12
+   pages keep Inter/Alice exactly. The footer wave overlap with 「ギフトセット」
+   was fixed 2026-12-08 (all footer content shifted down +34, copyright +28;
+   see the SiteFooter comment in App.jsx). */
+.home-serif {
+  font-family: 'Noto Serif JP', 'Hiragino Mincho ProN', serif;
+}
+
+.home-serif .tagline {
+  font-family: 'Noto Serif JP', serif;
+}
+
+.home-serif .hero-title {
+  font-family: 'Noto Serif JP', serif;
+}
+
+.home-serif .section-title {
+  font-size: 21px;
+  font-weight: 700;
+  line-height: 32px;
+}
+
+.home-serif .onsearch-title {
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 32px;
+  white-space: nowrap;
+}
+
+.home-serif .photo-rounded {
+  border-radius: 8px;
+}
+
+.home-serif .about-body {
+  font-size: 13.5px;
+  line-height: 22px;
+  text-align: justify;
+}
+
+.home-serif .about-body p {
+  margin: 0 0 12px;
+}
+
+.home-serif .about-body p:last-child {
+  margin-bottom: 0;
+}
+
+.home-serif .about-heading {
+  font-weight: 700;
+}
+
+.home-serif .brown-btn {
+  width: 207px;
+  height: 44px;
+  border-radius: 8px;
+  font-family: 'Noto Serif JP', serif;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.home-serif .item-title {
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 28px;
+}
+
+.home-serif .item-text {
+  font-size: 13.5px;
+  line-height: 22px;
+  text-align: justify;
+}
+
+.home-serif .item-text p {
+  margin: 0 0 12px;
+}
+
+.home-serif .item-text p:last-child {
+  margin-bottom: 0;
+}
+
+.home-serif .gift-text {
+  text-align: center;
+}
+
+.home-serif .gift-text p {
+  margin: 0 0 7px;
+}
+
+.home-serif .gift-text p:last-child {
+  margin-bottom: 0;
+}
+
+.home-serif .item-text-shop {
+  line-height: 28px;
+  text-align: left;
+}
+
+/* Columns size to their content (label width) with space-between, as in the
+   HTML — that reproduces the screenshots' uneven column centres (59/140/207/
+   269/341); a fixed 70px column puts columns 2-3 ~10px too far left, and a
+   70px column also wraps the 72px-wide 「岡崎のランニング」 label to 3 lines. */
+.home-serif .ing-col {
+  width: auto;
+}
+
+.home-serif .ing-ico {
+  height: 36px;
+}
+
+.home-serif .ing-label {
+  margin: 17px 0 0;
+}
+
+/* Access: stacked heading + value (dl in Poe's HTML), not side-by-side. */
+.home-serif .access-info p {
+  display: block;
+  margin: 0;
+}
+
+.home-serif .access-dt {
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 22px;
+}
+
+.home-serif .access-dd {
+  font-size: 13.5px;
+  line-height: 22px;
+  word-break: break-all;
+}
+
+.home-serif .access-pair {
+  margin-bottom: 21px;
+}
+
+.home-serif .access-pair:last-child {
+  margin-bottom: 0;
+}
+
+/* Footer is serif site-wide now (see the base .footer-link / .copyright
+   rules above) — the home-only overrides that used to live here were
+   removed 2026-12-08 when Poe's footer photo was applied to all pages.
+   (The .home-serif .to-top span override was likewise removed 2026-12-10
+   when the back-to-top was unified site-wide to Poe's photo — the base
+   .to-top span rule now carries the 13px Noto Serif JP 600.) */
+
+/* ---------- About page (Figma node 292:638, 401 x 1704) ---------- */
+.about-us {
+  font-size: 10px;
+  line-height: 20px;
+  white-space: pre-wrap;
+}
+
+.about-us p {
+  margin-bottom: 0;
+}
+
+.about-us-title {
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 15px;
+}
+
+.about-us-blank {
+  font-size: 32px;
+  line-height: 15px;
+}
+
+.story-body {
+  font-size: 10px;
+  line-height: 15px;
+  white-space: pre-wrap;
+}
+
+.story-body p {
+  margin-bottom: 0;
+}
+
+/* (The old .about-totop-btn / .about-totop-label rules were removed
+   2026-12-10 when every back-to-top was unified to the shared .to-top
+   control matching Poe's photo.) */
+
+/* ---------- Gift page (Figma node 292:669, 393 x 1596) ---------- */
+.gift-hero-label {
+  transform: translateX(-50%);
+  text-align: center;
+  white-space: nowrap;
+}
+
+.gift-hero-label p {
+  margin-bottom: 0;
+}
+
+.gift-en {
+  font-family: 'Alice', serif;
+  font-size: 14px;
+  line-height: 10px;
+}
+
+.gift-jp {
+  font-size: 8px;
+  line-height: 10px;
+}
+
+.gift-desc {
+  font-size: 8px;
+  font-weight: 300;
+  line-height: 10px;
+  white-space: pre-wrap;
+}
+
+.gift-desc p {
+  margin-bottom: 0;
+}
+
+.gift-desc-alice {
+  font-family: 'Alice', serif;
+  font-weight: 400;
+}
+
+.gift-price {
+  transform: translateX(-50%);
+  font-size: 10px;
+  font-weight: 700;
+  line-height: normal;
+  text-align: center;
+}
+
+.gift-price p {
+  margin-bottom: 0;
+}
+
+.gift-title {
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 32px;
+  letter-spacing: -0.16px;
+  white-space: nowrap;
+}
+
+.gift-intro {
+  transform: translateX(-50%);
+  font-size: 10px;
+  font-weight: 500;
+  line-height: 15px;
+  text-align: center;
+  white-space: pre-wrap;
+}
+
+.gift-intro p {
+  margin-bottom: 0;
+}
+
+.gift-box-label {
+  transform: translateX(-50%);
+  text-align: center;
+  white-space: nowrap;
+}
+
+.gift-box-label p {
+  margin-bottom: 0;
+}
+
+.gift-box-en {
+  font-family: 'Alice', serif;
+  font-size: 16px;
+  line-height: normal;
+}
+
+.gift-box-jp {
+  font-size: 8px;
+  line-height: normal;
+}
+
+.gift-grid-label {
+  transform: translateX(-50%);
+  text-align: center;
+  white-space: nowrap;
+}
+
+/* Grid photo that is a link (gift page: Lemon Cake photo → #/lemon-cake) */
+.gift-grid-photo-btn {
+  display: block;
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+}
+
+.gift-grid-photo-btn img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  /* 2026-12-10: rounded corners like the home/shop photos (8px, same as
+     .home-serif .photo-rounded) — Poe asked that the gift and products
+     pages' photos have the same shape as the shop photos. This covers
+     the gift grid, products ranking + grid, and shop photos; their
+     sizes are unchanged. */
+  border-radius: 8px;
+}
+
+/* Shop page product photos only: rounded corners like the home photos
+   (8px, same as .home-serif .photo-rounded) — added 2026-12-10; now
+   redundant with .gift-grid-photo-btn img above, kept for clarity. */
+.shop-photo-btn img {
+  border-radius: 8px;
+}
+
+.gift-grid-label p {
+  margin-bottom: 0;
+}
+
+.gift-grid-en {
+  font-family: 'Alice', serif;
+  font-size: 13px;
+  line-height: 10px;
+}
+
+.gift-grid-jp {
+  font-size: 8px;
+  line-height: 10px;
+}
+
+.footer-current {
+  font-size: 16px;
+  line-height: 1.4;
+  letter-spacing: -0.16px;
+  color: #fff;
+  white-space: nowrap;
+  cursor: default;
+}
+
+/* ---------- Gift detail page (Figma node 292:879, 393 x 1162) ---------- */
+.gift-detail-title {
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.gift-detail-title p {
+  margin-bottom: 0;
+}
+
+.gift-detail-title-en {
+  font-family: 'Alice', serif;
+  font-size: 24px;
+  line-height: 10px;
+}
+
+.gift-detail-title-jp {
+  font-size: 8px;
+  line-height: 10px;
+}
+
+.gift-detail-meta {
+  font-size: 8px;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.gift-detail-qty-text {
+  font-size: 4px;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.gift-detail-small-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 109px;
+  height: 19px;
+  border-radius: 5px;
+  background: #8b5e3c;
+  color: #fff;
+  font-size: 8px;
+  line-height: 1.4;
+  letter-spacing: -0.08px;
+}
+
+.gift-detail-intro {
+  font-size: 8px;
+  line-height: 15px;
+  white-space: pre-wrap;
+}
+
+.gift-detail-intro p {
+  margin-bottom: 0;
+}
+
+.gift-detail-intro-sub {
+  transform: translateX(-50%);
+  text-align: center;
+  font-size: 8px;
+  line-height: 30px;
+  white-space: nowrap;
+}
+
+.gift-detail-row {
+  display: flex;
+  align-items: center;
+  font-size: 8px;
+  line-height: 30px;
+  white-space: nowrap;
+}
+
+.gift-detail-row ul {
+  list-style: disc;
+  padding-left: 12px;
+  margin: 0;
+}
+
+/* Third accordion row on the purchase pages (Lemon Cake node 292:925,
+   White Chocolate node 292:1150): the label is centred (translate
+   -50%/-50% in JSX) and the text is 10px (not 8px), with a wider bullet
+   margin (15px, as in Figma's generated code). */
+.lemon-buy-row3 {
+  transform: translate(-50%, -50%);
+  font-size: 10px;
+  line-height: 30px;
+  white-space: nowrap;
+}
+
+.lemon-buy-row3 ul {
+  list-style: disc;
+  padding-left: 15px;
+  margin: 0;
+}
+
+.gift-detail-chevron {
+  display: block;
+  transition: transform 0.2s ease;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+/* Buy-page chevron (v) flips to ^ when its row is open (2026-12-10). */
+.gift-detail-chevron.open {
+  transform: rotate(180deg);
+}
+
+.gift-detail-review {
+  font-size: 8px;
+  line-height: 15px;
+  white-space: pre-wrap;
+}
+
+.gift-detail-rec-title {
+  transform: translateX(-50%);
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.4;
+  letter-spacing: -0.16px;
+  white-space: nowrap;
+  text-align: center;
+}
+
+.gift-detail-arrow {
+  width: 25px;
+  height: 24px;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.gift-detail-arrow img {
+  width: 15px;
+  height: 15px;
+  object-fit: contain;
+}
+
+.gift-detail-arrow-flip {
+  display: flex;
+  transform: rotate(180deg);
+}
+
+/* ---------- Menu overlay (Figma node 292:1370 "iPhone 16 - 7", 393 x 831) ---------- */
+.sp-menu {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  background: #f5e9d3;
+  overflow: hidden;
+}
+
+/* Poe 2026-12-10 23:43 JST correction (supersedes the 23:17 all-green
+   menu): on desktop/tablet (viewport ≥394px) the menu is a cream #f5e9d3
+   column exactly 393px wide, centred like the page canvas, with the area
+   outside it the same pale green #dcebd8 as the outside-canvas area —
+   the same layout as the rest of the site on desktop. On smartphone
+   (viewport ≤393px) the whole menu stays cream. The outer overlay
+   (.sp-menu) is green at ≥394px; the cream column is the separate
+   .sp-menu-column layer below. It is NOT scaled, so it stays exactly
+   393px wide at any viewport height — unlike .sp-menu-canvas, whose
+   visual width is 393px x menuScale (menuScale = min(vw/393, vh/831)),
+   so a background on the canvas itself would not be 393px wide. */
+@media (min-width: 394px) {
+  .sp-menu {
+    background: #dcebd8;
+  }
+  .sp-menu-column {
+    background: #f5e9d3;
+  }
+}
+
+/* Cream 393px column behind the menu canvas on desktop (see the comment
+   above): exactly 393px wide, centred, full viewport height, aligned
+   with the page canvas. On smartphone it has no background, so the
+   outer cream overlay shows through and the menu stays all cream.
+   It never intercepts clicks (pointer-events: none). */
+.sp-menu-column {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  bottom: 0;
+  width: 393px;
+  margin-left: -196.5px;
+  pointer-events: none;
+}
+
+/* 393x831 design canvas, uniformly scaled to fit the viewport (the same
+   pattern as the page scaling wrapper) and centred horizontally. The
+   logo / X / links inside keep their Figma positions, so at 393x852 the
+   scale is exactly 1 and the menu is pixel-identical to the fixed-px
+   version, while on narrower, taller or shorter screens everything
+   scales together like the design instead of the X drifting off the
+   corner or the links bunching up. */
+.sp-menu-canvas {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  width: 393px;
+  height: 831px;
+  margin-left: -196.5px;
+  transform-origin: top center;
+}
+
+.sp-menu-logo {
+  position: absolute;
+  left: 45px;
+  top: 27px;
+  width: 70px;
+  height: 32px;
+  object-fit: cover;
+}
+
+/* Close button: an X of two rotated bars (Figma "ナビ" 315,33 27x24) */
+.sp-menu-close {
+  position: absolute;
+  left: 315px;
+  top: 33px;
+  width: 27px;
+  height: 24px;
+}
+
+.sp-menu-close-bar {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 33.346px;
+  height: 2.779px;
+  margin-left: -16.673px;
+  margin-top: -1.39px;
+  background: #000;
+}
+
+.sp-menu-close-bar-a {
+  transform: rotate(41.63deg) skewX(-6.73deg) scaleY(0.99);
+}
+
+.sp-menu-close-bar-b {
+  transform: rotate(-41.63deg) skewX(6.73deg) scaleY(0.99);
+}
+
+.sp-menu-nav {
+  position: absolute;
+  inset: 0;
+  /* The nav covers the whole overlay; only the links themselves may
+     receive pointer events, so the X button above stays clickable. */
+  pointer-events: none;
+}
+
+.sp-menu-link {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  height: 43px;
+  pointer-events: auto;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.4;
+  letter-spacing: -0.16px;
+  color: #000;
+  white-space: nowrap;
+  text-align: center;
+}
+
+/* ---------- Lemon Cake page (Figma node 292:815, 393 x 1045) ---------- */
+.lemon-cake-title {
+  transform: translateX(-50%);
+  text-align: center;
+}
+
+.lemon-cake-title p {
+  margin-bottom: 0;
+}
+
+.lemon-cake-title-en {
+  font-family: 'Alice', serif;
+  font-size: 24px;
+  line-height: normal;
+}
+
+.lemon-cake-title-jp {
+  font-size: 8px;
+  line-height: normal;
+}
+
+.lemon-cake-info {
+  font-size: 10px;
+  line-height: 1.3;
+  letter-spacing: -0.1px;
+  white-space: pre-wrap;
+}
+
+.lemon-cake-info p {
+  margin-bottom: 0;
+}
+
+/* ---------- White Chocolate page (Figma node 292:835, 393 x 1033) ---------- */
+.white-choc-title {
+  transform: translateX(-50%);
+  text-align: center;
+}
+
+.white-choc-title p {
+  margin-bottom: 0;
+}
+
+.white-choc-title-en {
+  font-family: 'Alice', serif;
+  font-size: 24px;
+  line-height: 15px;
+}
+
+.white-choc-title-jp {
+  font-size: 8px;
+  line-height: 15px;
+}
+
+.white-choc-info {
+  font-size: 10px;
+  line-height: 1.3;
+  letter-spacing: -0.1px;
+  white-space: pre-wrap;
+}
+
+.white-choc-info p {
+  margin-bottom: 0;
+}
+
+/* ---------- Lemon Cookies page (Figma node 292:1199, 393 x 1009) ---------- */
+.lemon-cookies-title {
+  transform: translateX(-50%);
+  text-align: center;
+  white-space: nowrap; /* "Lemon Cookies" (24px Alice, ~185px) is wider than the Figma frame (166px) — Figma shows it on one line, overflowing the frame; without nowrap it wraps to two lines */
+}
+
+.lemon-cookies-title p {
+  margin-bottom: 0;
+}
+
+.lemon-cookies-title-en {
+  font-family: 'Alice', serif;
+  font-size: 24px;
+  line-height: 15px;
+}
+
+.lemon-cookies-title-jp {
+  font-size: 8px;
+  line-height: 15px;
+}
+
+.lemon-cookies-title-blank {
+  font-size: 16px;
+  line-height: 15px;
+}
+
+.lemon-cookies-info {
+  font-size: 10px;
+  line-height: 1.3;
+  letter-spacing: -0.1px;
+  white-space: pre-wrap;
+}
+
+.lemon-cookies-info p {
+  margin-bottom: 0;
+}
+
+/* ---------- Florentin page (Figma node 292:1308, 393 x 1049) ---------- */
+.florentin-title {
+  transform: translateX(-50%);
+  text-align: center;
+  white-space: nowrap;
+}
+
+.florentin-title p {
+  margin-bottom: 0;
+}
+
+.florentin-title-en {
+  font-family: 'Alice', serif;
+  font-size: 24px;
+  line-height: 15px;
+}
+
+.florentin-title-jp {
+  font-size: 8px;
+  line-height: 15px;
+}
+
+.florentin-info {
+  font-size: 10px;
+  line-height: 1.3;
+  letter-spacing: -0.1px;
+  white-space: pre-wrap;
+}
+
+.florentin-info p {
+  margin-bottom: 0;
+}
+
+/* ---------- Choco Nut Cake page (Figma node 292:1350, 393 x 1049) ---------- */
+.choco-nut-title {
+  transform: translateX(-50%);
+  text-align: center;
+  white-space: nowrap;
+}
+
+.choco-nut-title p {
+  margin-bottom: 0;
+}
+
+.choco-nut-title-en {
+  font-family: 'Alice', serif;
+  font-size: 24px;
+  line-height: 15px;
+}
+
+.choco-nut-title-jp {
+  font-size: 8px;
+  line-height: 15px;
+}
+
+.choco-nut-info {
+  font-size: 10px;
+  line-height: 1.3;
+  letter-spacing: -0.1px;
+  white-space: pre-wrap;
+}
+
+.choco-nut-info p {
+  margin-bottom: 0;
+}
+
+/* ---------- Beurre de neige page (Figma node 292:1329, 393 x 1037) ---------- */
+.beurre-title {
+  transform: translateX(-50%);
+  text-align: center;
+  white-space: nowrap;
+}
+
+.beurre-title p {
+  margin-bottom: 0;
+}
+
+.beurre-title-en {
+  font-family: 'Alice', serif;
+  font-size: 24px;
+  line-height: 15px;
+}
+
+.beurre-title-jp {
+  font-size: 8px;
+  line-height: 15px;
+}
+
+.beurre-info {
+  font-size: 10px;
+  line-height: 1.3;
+  letter-spacing: -0.1px;
+  white-space: pre-wrap;
+}
+
+.beurre-info p {
+  margin-bottom: 0;
+}
+
+/* ---------- Cart page (Figma node 292:1268, 393 x 947) ---------- */
+/* White override (only #/review and #/order-complete use these classes — the site is cream #f5e9d3 again since Poe's 2026-12-08 correction; only the order-complete page stays white). */
+.sp-root-white {
+  background: #fff;
+}
+
+.sp-viewport-white {
+  background: #fff;
+}
+
+.sp-canvas-white {
+  background: #fff;
+}
+
+/* Desktop outside-canvas background (Poe 2026-12-08 23:47 JST): on viewports
+   wider than the 393px canvas, the full-width .sp-root (which is what shows
+   left/right of the centred 393px .sp-viewport) is pale green #dcebd8 instead
+   of cream/white — on ALL pages, including the white ones (#/review,
+   #/order-complete), whose canvas stays white via .sp-viewport-white /
+   .sp-canvas-white above (those are 393px wide, so this rule never touches
+   them). This block must stay AFTER the white overrides so it wins at equal
+   specificity. The menu overlay is cream on smartphone and the same pale
+   green at ≥394px (see the .sp-menu media query) and the fixed header
+   stays 393px wide. */
+@media (min-width: 394px) {
+  .sp-root,
+  .sp-root-white {
+    background: #dcebd8;
+  }
+}
+
+/* ---------- Cart page (Poe's screenshot, 2026-12-08) ---------- */
+/* Cream background #f5e9d3 again since Poe's 2026-12-08 correction (only #/order-complete stays white; the site was white for a few hours on 2026-12-08), Noto Serif JP (600/700) like the home/order pages.
+   All sizes measured from Poe's screenshot (752px wide, scale 0.523). */
+.cart2 {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 393px;
+  height: 611px;
+  font-family: 'Noto Serif JP', 'Hiragino Mincho ProN', serif;
+  color: #000;
+}
+
+.cart2 p {
+  margin-bottom: 0;
+}
+
+.cart2-title {
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 20px;
+  white-space: nowrap;
+}
+
+/* Top close ×: two rotated bars, centred on the screenshot's × ink */
+.cart2-close {
+  width: 20px;
+  height: 20px;
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+}
+
+.cart2-close-bar {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 11px;
+  height: 1.5px;
+  margin-left: -5.5px;
+  margin-top: -0.75px;
+  background: #000;
+}
+
+.cart2-close-bar-a {
+  transform: rotate(45deg);
+}
+
+.cart2-close-bar-b {
+  transform: rotate(-45deg);
+}
+
+.cart2-photo {
+  border-radius: 8px;
+}
+
+.cart2-item-title {
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 24px;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.cart2-item-sub {
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 16px;
+  text-align: center;
+  white-space: nowrap;
+}
+
+/* Stepper: − [count] ＋ in one row; grey #ccc segments, white count box */
+.cart2-stepper {
+  display: flex;
+  height: 37px;
+}
+
+.cart2-step-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 37px;
+  height: 37px;
+  background: #ccc;
+  border: 0;
+  padding: 0;
+  color: #000;
+  font-family: 'Noto Serif JP', serif;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.cart2-step-btn:first-child {
+  border-radius: 4px 0 0 4px;
+}
+
+.cart2-step-btn:last-child {
+  border-radius: 0 4px 4px 0;
+}
+
+.cart2-step-count {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 37px;
+  background: #fff;
+  color: #000;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.cart2-total-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 20px;
+  white-space: nowrap;
+}
+
+.cart2-tax {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+  white-space: nowrap;
+}
+
+/* Per-row unit price + line total (real cart, 2026-12-11): centred in the
+   name/stepper column, below the stepper, inside the photo's height. */
+.cart2-unit-price {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.cart2-line-total {
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 20px;
+  text-align: center;
+  white-space: nowrap;
+}
+
+/* Empty cart: message + shop button (2026-12-11) */
+.cart2-empty-msg {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.cart2-btn.cart2-empty-btn {
+  width: 220px;
+}
+
+.cart2-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 160px;
+  height: 40px;
+  border: 0;
+  border-radius: 8px;
+  background: #846041;
+  color: #fff;
+  font-family: 'Noto Serif JP', serif;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: normal;
+  cursor: pointer;
+}
+
+/* ---------- Review page (Poe's 2 screenshots, 393 x 1111) ---------- */
+/* White background. The form is now a REAL fillable form (not the flat
+   review-form.jpg image). Inputs have 2px black borders (screenshot-
+   measured, #000) with 6px radius; placeholders are #999. Stars are 24px
+   glyphs in 30px buttons (grey #999 outlines unselected, filled brown
+   #846041 when selected). Buttons are 153x40 with 8px radius. */
+.review-page {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 393px;
+  font-family: 'Noto Serif JP', 'Hiragino Mincho ProN', serif;
+  color: #000;
+}
+
+.review-page p {
+  margin-bottom: 0;
+}
+
+.review-heading {
+  left: 0;
+  width: 393px;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 24px;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.review-rating-label {
+  left: 0;
+  width: 393px;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 18px;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.review-stars {
+  display: flex;
+  gap: 6px;
+}
+
+.review-star {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+}
+
+.review-label {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+  white-space: nowrap;
+}
+
+.review-input {
+  height: 39px;
+  border: 2px solid #000;
+  border-radius: 6px;
+  background: #fff;
+  padding: 0 14px;
+  box-sizing: border-box;
+  font-family: 'Noto Serif JP', 'Hiragino Mincho ProN', serif;
+  font-size: 14px;
+  font-weight: 600;
+  color: #000;
+}
+
+.review-input::placeholder {
+  color: #999;
+}
+
+.review-textarea {
+  height: 125px;
+  border: 2px solid #000;
+  border-radius: 6px;
+  background: #fff;
+  padding: 12px 14px;
+  box-sizing: border-box;
+  font-family: 'Noto Serif JP', 'Hiragino Mincho ProN', serif;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+  color: #000;
+}
+
+.review-textarea::placeholder {
+  color: #999;
+}
+
+.review-note {
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 17px;
+}
+
+.review-cancel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 153px;
+  height: 40px;
+  background: #fff;
+  border: 2px solid #000;
+  border-radius: 8px;
+  color: #000;
+  font-family: 'Noto Serif JP', 'Hiragino Mincho ProN', serif;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: normal;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.review-submit {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 153px;
+  height: 40px;
+  background: #846041;
+  border: 0;
+  border-radius: 8px;
+  color: #fff;
+  font-family: 'Noto Serif JP', 'Hiragino Mincho ProN', serif;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: normal;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+/* ---------- Saved reviews (2026-12-10) ---------- */
+/* Validation error on the review form: red, centred under the note. */
+.review-error {
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 18px;
+  text-align: center;
+  color: #c00;
+}
+
+/* Missing required field: red border (textarea / input) or outline (stars). */
+.review-input-error {
+  border-color: #c00;
+}
+
+.review-stars-error {
+  outline: 2px solid #c00;
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* Thank-you message on the confirmation after saving. */
+.review-thanks {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 22px;
+  text-align: center;
+}
+
+/* Saved reviews under お客様のレビュー (order + buy pages): 16px gap
+   above the block (the extra height reported to App includes it). Each
+   review is left-aligned for readability (the static review above it is
+   centred); the email is never rendered. */
+.order-saved-reviews {
+  margin-top: 16px;
+  text-align: left;
+}
+
+.saved-review {
+  margin-bottom: 14px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid #d8c9b8;
+}
+
+.saved-review:last-child {
+  margin-bottom: 0;
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+
+.saved-review-stars {
+  display: flex;
+  gap: 2px;
+  margin-bottom: 4px;
+}
+
+.saved-review-meta {
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 16px;
+  color: #846041;
+  margin-bottom: 4px;
+}
+
+.saved-review-title {
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 19px;
+  margin-bottom: 4px;
+}
+
+.saved-review-text {
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 18px;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+/* ---------- Online Shop page (Figma node 292:782, 393 x 1218) ---------- */
+/* Hero "Online Shop" title (Alice 16px, overlaid on the hero photo) and
+   the tagline (Inter SemiBold 11px, one line as in the Figma screenshot —
+   the text is wider than its 273px box, so nowrap keeps it on one line).
+   Intro keeps the generated code's leading/trailing spaces. Prices are
+   Inter Bold 8px, centred under each product. */
+.shop-hero-title {
+  font-family: 'Alice', serif;
+  font-size: 16px;
+  line-height: 40px;
+  white-space: nowrap;
+}
+
+.shop-tagline {
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 30px;
+  white-space: nowrap;
+}
+
+.shop-title {
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 30px;
+  white-space: nowrap;
+}
+
+.shop-intro {
+  font-size: 10px;
+  line-height: 15px;
+  text-align: justify;
+  white-space: pre-wrap;
+}
+
+.shop-intro p {
+  margin-bottom: 0;
+}
+
+.shop-price {
+  font-size: 8px;
+  font-weight: 700;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+/* ---------- All-products page (Figma node 292:712, 393 x 1905) ---------- */
+.products-tab {
+  font-size: 8px;
+  font-weight: 700;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+/* Ranking badges (2026-12-10, Poe's request): the plain ① ➁ ③ text
+   glyphs were replaced with styled circles — filled brown #8b5e3c
+   (same as the page's 「詳しくはこちら」 .brown-btn), white bold number
+   centred inside, 28px diameter, 15px number. All three badges are
+   uniform, so the old Figma quirk (➁ was a different glyph style from
+   ①/③) is gone. Positions keep the old glyph lefts (67 / 214 / 67);
+   tops are centred in the gaps (title bottom 178 → photo top 210 for
+   row 1; price bottom 362 → photo top 396 for ③), so nothing else
+   moves and the page height is unchanged. */
+.products-rank-badge {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: #8b5e3c;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.products-story {
+  font-size: 10px;
+  line-height: 15px;
+  white-space: pre-wrap;
+}
+
+.products-story p {
+  margin-bottom: 0;
+}
+
+/* ---------- Screenshot-style order pages (Poe's 3 screenshots, 2026-12-08) ---------- */
+/* Single-column order pages reached from every 「ご注文いただけます」
+   button. Layout measured from Poe's screenshots (754px wide, scale
+   393/754 ≈ 0.521). Noto Serif JP (600 body / 700 headings) like the
+   home page, NOT Alice/Inter. Brown #846041 and stepper grey #efefef
+   sampled from the screenshots. */
+.order-page {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 393px;
+  font-family: 'Noto Serif JP', 'Hiragino Mincho ProN', serif;
+  color: #000;
+}
+
+.order-page p {
+  margin-bottom: 0;
+}
+
+.order-photo {
+  border-radius: 8px;
+}
+
+.order-title {
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 34px;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.order-subtitle {
+  margin-top: 18px;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.order-price {
+  left: 0;
+  width: 393px;
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 20px;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.order-tax {
+  left: 0;
+  width: 393px;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 20px;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.order-qty-label {
+  left: 0;
+  width: 393px;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 20px;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.order-step-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 24px;
+  background: #efefef;
+  border: 1px solid #333;
+  border-radius: 4px;
+  color: #000;
+  font-family: 'Noto Serif JP', serif;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.order-qty-count {
+  left: 0;
+  width: 393px;
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 20px;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.order-wide-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 206px;
+  height: 44px;
+  border-radius: 8px;
+  background: #846041;
+  color: #fff;
+  font-family: 'Noto Serif JP', serif;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: normal;
+  cursor: pointer;
+}
+
+.order-intro {
+  left: 0;
+  width: 393px;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 38px;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.order-acc-row {
+  display: flex;
+  align-items: center;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 50px;
+  white-space: nowrap;
+  /* A real <button> (2026-12-10): reset the native button look so the
+     row looks exactly as it did as a <div>. */
+  background: transparent;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+  text-align: left;
+  font-family: inherit;
+  color: inherit;
+}
+
+.order-acc-row span {
+  margin-left: 10px;
+}
+
+.order-acc-tri {
+  display: block;
+  flex: none;
+  transition: transform 0.2s ease;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.order-acc-tri.open {
+  transform: rotate(90deg);
+}
+
+/* Expanded accordion body (order pages + buy pages, 2026-12-10): 13px /
+   21px, left-aligned, wrapping; measured by the page so the rows below
+   and the canvas shift by its exact height. */
+.acc-body {
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 21px;
+  text-align: left;
+  padding: 12px 0 14px;
+}
+
+/* Transparent tap target over a buy page's accordion row slot (2026-12-10):
+   the row itself keeps its <ul> markup, which cannot sit inside a
+   <button>, so this invisible button on top is the control. */
+.buy-acc-hit {
+  background: transparent;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+}
+
+.order-review-title {
+  left: 0;
+  width: 393px;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 20px;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.order-review-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 121px;
+  height: 37px;
+  border-radius: 8px;
+  background: #846041;
+  color: #fff;
+  font-family: 'Noto Serif JP', serif;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: normal;
+  cursor: pointer;
+}
+
+.order-cust-title {
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 20px;
+  white-space: nowrap;
+}
+
+.order-review-text {
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 21px;
+  text-align: center;
+}
+
+.order-review-text p {
+  margin-bottom: 10px;
+}
+
+.order-rec-title {
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 20px;
+  white-space: nowrap;
+}
+
+.order-carousel-arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+}
+
+/* (The old .order-totop-label rule was removed 2026-12-10 when the
+   order pages' back-to-top was unified to the shared .to-top control
+   matching Poe's photo.) */
+
+/* ---------- Checkout page (Poe's 2 screenshots, 2026-12-08) ---------- */
+/* Payment form reached from the 5 order pages' 「注文する」 buttons.
+   Layout measured from Poe's screenshots (750px wide, scale 393/750
+   ≈ 0.524). White sheet with rounded top corners over the cream
+   background; Noto Serif JP (600 body / 700 headings) like the home
+   and order pages — except G Pay, whose text is sans (Inter). */
+.checkout-page {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 393px;
+  font-family: 'Noto Serif JP', 'Hiragino Mincho ProN', serif;
+  color: #000;
+}
+
+.checkout-page p {
+  margin-bottom: 0;
+}
+
+.checkout-sheet {
+  background: #fff;
+  border-radius: 8px 8px 0 0;
+}
+
+.checkout-gpay {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 342px;
+  height: 48px;
+  background: #000;
+  color: #fff;
+  border: 0;
+  border-radius: 8px;
+  font-family: 'Inter', sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.checkout-or {
+  display: flex;
+  align-items: center;
+  height: 24px;
+}
+
+.checkout-or-line {
+  flex: 1;
+  height: 1px;
+  background: #ddd;
+}
+
+.checkout-or-text {
+  margin: 0 12px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #767676;
+  white-space: nowrap;
+}
+
+.checkout-pay-title {
+  left: 0;
+  width: 393px;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 28px;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.checkout-secure {
+  left: 0;
+  width: 393px;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 20px;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.checkout-radio {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 13px;
+  height: 13px;
+  background: #fff;
+  border: 1.5px solid #767676;
+  border-radius: 50%;
+  padding: 0;
+  cursor: pointer;
+}
+
+.checkout-radio-dot {
+  display: block;
+  width: 7px;
+  height: 7px;
+  background: #5d91f8;
+  border-radius: 50%;
+}
+
+.checkout-radio-label {
+  left: 0;
+  width: 393px;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 20px;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.checkout-input {
+  height: 35px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background: #fff;
+  padding: 0 10px;
+  box-sizing: border-box;
+  font-family: 'Noto Serif JP', 'Hiragino Mincho ProN', serif;
+  font-size: 14px;
+  font-weight: 600;
+  color: #000;
+}
+
+.checkout-input::placeholder {
+  color: #8c8c8c;
+}
+
+.checkout-select-wrap {
+  position: absolute;
+}
+
+.checkout-select {
+  width: 100%;
+  height: 100%;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background: #fff;
+  padding: 0 30px 0 10px;
+  box-sizing: border-box;
+  font-family: 'Noto Serif JP', 'Hiragino Mincho ProN', serif;
+  font-size: 14px;
+  font-weight: 600;
+  color: #000;
+  appearance: none;
+  -webkit-appearance: none;
+}
+
+.checkout-select-chev {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+
+.checkout-field-label {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+  white-space: nowrap;
+}
+
+.checkout-check {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 16px;
+  height: 16px;
+  background: #fff;
+  border: 1.5px solid #767676;
+  border-radius: 2px;
+  padding: 0;
+  cursor: pointer;
+}
+
+.checkout-check-label {
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 20px;
+  white-space: nowrap;
+}
+
+.checkout-billing-title {
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 24px;
+  white-space: nowrap;
+}
+
+.checkout-submit {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 161px;
+  height: 39px;
+  border: 0;
+  border-radius: 8px;
+  background: #846041;
+  color: #fff;
+  font-family: 'Noto Serif JP', 'Hiragino Mincho ProN', serif;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: normal;
+  cursor: pointer;
+}
+
+/* ---------- Order complete page (#/order-complete, Poe's 2 screenshots) ---------- */
+.order-complete-page {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 393px;
+  font-family: 'Noto Serif JP', 'Hiragino Mincho ProN', serif;
+  color: #000;
+}
+
+.order-complete-page p {
+  margin-bottom: 0;
+}
+
+.order-complete-heading {
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 22px;
+  white-space: nowrap;
+}
+
+.order-complete-login {
+  background: none;
+  border: 0;
+  padding: 0;
+  font-family: 'Noto Serif JP', 'Hiragino Mincho ProN', serif;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+  color: #000;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.order-complete-center-title {
+  left: 0;
+  width: 393px;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 22px;
+  text-align: center;
+  white-space: nowrap;
+}
+
+/* ---------- Order done page (#/order-done, new 2026-12-11) ---------- */
+.order-done-page {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 393px;
+  font-family: 'Noto Serif JP', 'Hiragino Mincho ProN', serif;
+  color: #000;
+}
+
+.order-done-page p {
+  margin-bottom: 0;
+}
+
+/* ---------- Access page (Figma node 292:759, 393 x 1552) ---------- */
+.access-hero-text {
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: normal;
+  color: #fff;
+  white-space: nowrap;
+}
+
+.access-heading {
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: normal;
+  color: #000;
+  white-space: nowrap;
+}
+
+.access-info {
+  font-family: 'Inter', sans-serif;
+  font-size: 8px;
+  font-weight: 500;
+  line-height: 15px;
+  color: #000;
+  text-align: justify;
+  white-space: pre-wrap;
+}
+
+.access-info p {
+  margin-bottom: 0;
+}
+
+/* Instagram / email are real links (Figma shows plain text); keep them
+   visually identical to the surrounding text. */
+.access-info a {
+  color: inherit;
+}
+
+.access-train {
+  font-family: 'Inter', sans-serif;
+  font-size: 8px;
+  font-weight: 500;
+  line-height: normal;
+  color: #000;
+  white-space: pre;
+}
+
+/* Illustrated map: Figma's overflow-hidden window (img at left -58.64%,
+   width 158.64%) — the visible crop, NOT the full uncropped image. */
+.access-map-window {
+  overflow: hidden;
+}
+
+.access-map-window img {
+  position: absolute;
+  left: -58.64%;
+  top: 0;
+  width: 158.64%;
+  height: 100%;
+  max-width: none;
+}
+
+.access-map-title {
+  font-family: 'Alice', serif;
+  font-size: 16px;
+  line-height: 40px;
+  color: #000;
+  text-align: justify;
+  /* Figma renders "Google Map" on one line in Alice (ink 83px in the
+     84px box); keep it on one line even if Alice fails to load and a
+     wider fallback serif is used, so it can never wrap onto the map
+     image below. With Alice loaded this changes nothing. */
+  white-space: nowrap;
+}
+
+/* ---------- Shopping Guide page (Figma node 292:848, 393 x 1042) ---------- */
+/* Headings are Alex Brush 16px/40px in Figma's generated code, but Alex
+   Brush is not loaded (and has no Japanese glyphs) — they render in
+   Noto Serif JP 700, the closest loaded font to the screenshot's
+   script-like headings. The 122px box is narrower than the 8-char
+   heading at 16px, so nowrap keeps it on one line as in the screenshot
+   (same safety net as .access-map-title). */
+.guide-heading {
+  font-family: 'Noto Serif JP', serif;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 40px;
+  color: #000;
+  white-space: nowrap;
+}
+
+.guide-intro {
+  font-family: 'Inter', sans-serif;
+  font-size: 10px;
+  font-weight: 500;
+  line-height: normal;
+  color: #000;
+}
+
+.guide-intro-2 {
+  font-family: 'Inter', sans-serif;
+  font-size: 10px;
+  font-weight: 500;
+  line-height: 20px;
+  color: #000;
+}
+
+/* Bullet list: real <ul><li> list-disc markers (as in Figma's generated
+   code and the buy pages' accordions). Measured from the Figma
+   screenshot: bullet • at x≈39-44, heading ink at x≈46 (ul
+   padding-left 7px), bodies at x≈57 (the <p> pad below), while item
+   1's body starts at the block edge x≈39.6 with its first line pushed
+   to x≈53 by its 6 leading spaces. */
+.guide-bullets {
+  font-family: 'Inter', sans-serif;
+  color: #000;
+}
+
+.guide-bullets ul {
+  list-style: disc;
+  padding-left: 7px;
+  margin: 0;
+}
+
+.guide-bullet-head {
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 30px;
+  white-space: nowrap;
+}
+
+.guide-bullet-body {
+  font-size: 10px;
+  font-weight: 400;
+  line-height: 20px;
+  margin: 0;
+  /* Figma's codegen uses whitespace-pre-wrap on these bodies — it
+     preserves the leading spaces (item 1's 6 spaces, item 3's second
+     paragraph's 2 spaces) that white-space: normal would collapse and
+     strip at the line start. Without it, item 1's first line starts at
+     the block edge instead of x≈53 and the body measures 61px. */
+  white-space: pre-wrap;
+}
+
+.guide-bullet-body-ind {
+  padding-left: 18px;
+}
+
+/* Divider Line 8: Figma's 19aff.svg is a black 1px line, 280 wide —
+   a CSS border-top is identical. */
+.guide-divider {
+  border-top: 1px solid #000;
+}
+
+/* 送料 line: Alex Brush 10px/40px in codegen — same Noto Serif JP
+   substitution as the headings (600 here, matching the screenshot's
+   lighter stroke). Full-width ． kept verbatim. */
+.guide-ship-line {
+  font-family: 'Noto Serif JP', serif;
+  font-size: 10px;
+  font-weight: 600;
+  line-height: 40px;
+  color: #000;
+  white-space: nowrap;
+}
+
+/* ---------- Button hover / press feedback (Poe 2026-12-10: 「全ページにある
+   ボタンを押すと色が変わるような mouse hover」 — like the brown 「詳しく見る」
+   button in Poe's screenshot). Every button changes colour on :hover
+   (mouse, desktop) and :active (press/tap, phone) with the SAME colour, and
+   a 0.2s transition. Normal-state colours, sizes, positions and text are
+   unchanged; only the colour changes, so no layout moves on hover.
+   The two browns stay distinct — each darkens by ~18% (×0.82) to its own
+   darker value, they are NOT unified to one brown:
+     #8b5e3c (Figma info/buy pages)  → #724d31
+     #846041 (screenshot order/checkout/cart/review pages) → #6c4f35
+   White review-cancel → warm beige #f0e6d6. Order stepper #efefef → #dcdcdc;
+   cart stepper #ccc → #b8b8b8. G Pay #000 → #333. Header menu/cart icons
+   fade only the icon image (opacity .75) so the cart count badge stays
+   crisp. Text links (footer, back-to-top, Instagram, menu links) and the
+   logo button are deliberately NOT changed. */
+.brown-btn, .gift-detail-small-btn,
+.order-wide-btn, .order-review-btn, .cart2-btn,
+.review-submit, .checkout-submit, .review-cancel,
+.order-step-btn, .cart2-step-btn, .checkout-gpay {
+  transition: background-color 0.2s ease;
+}
+
+.brown-btn:hover, .brown-btn:active,
+.gift-detail-small-btn:hover, .gift-detail-small-btn:active {
+  background: #724d31;
+}
+
+.order-wide-btn:hover, .order-wide-btn:active,
+.order-review-btn:hover, .order-review-btn:active,
+.cart2-btn:hover, .cart2-btn:active,
+.review-submit:hover, .review-submit:active,
+.checkout-submit:hover, .checkout-submit:active {
+  background: #6c4f35;
+}
+
+.review-cancel:hover, .review-cancel:active {
+  background: #f0e6d6;
+}
+
+.order-step-btn:hover, .order-step-btn:active {
+  background: #dcdcdc;
+}
+
+.cart2-step-btn:hover, .cart2-step-btn:active {
+  background: #b8b8b8;
+}
+
+.checkout-gpay:hover, .checkout-gpay:active {
+  background: #333333;
+}
+
+.header-btn img {
+  transition: opacity 0.2s ease;
+}
+
+.header-btn:hover img, .header-btn:active img {
+  opacity: 0.75;
+}

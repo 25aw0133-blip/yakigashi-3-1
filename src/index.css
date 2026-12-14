@@ -1,0 +1,46 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  background: #f5e9d3;
+}
+
+/* Desktop (Poe 2026-12-08 23:47 JST: 「Desktop に開くとモバイルサイズ以外
+   の背景をpale green 色にしてください」): on viewports wider than the 393px
+   mobile canvas, the area OUTSIDE the canvas is pale green #dcebd8 (soft
+   green that harmonises with the cream #f5e9d3 and the icon green #a6d19e).
+   The canvas itself keeps its own background (cream, white on #/review and
+   #/order-complete) — see .sp-viewport/.sp-canvas and the .sp-root rule in
+   App.css, which is overridden the same way below. At 393px and 360px this
+   media query does not fire, so mobile stays cream. */
+@media (min-width: 394px) {
+  html,
+  body {
+    background: #dcebd8;
+  }
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  display: block;
+}
+
+a {
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}
